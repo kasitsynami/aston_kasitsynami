@@ -1,17 +1,39 @@
 package org.example;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        Dog dog1 = new Dog("Бобик");
+        Cat cat1 = new Cat("Мурзик");
+        Cat cat2 = new Cat("Барсик");
+
+        dog1.run(150);
+        dog1.swim(5);
+
+        cat1.run(100);
+        cat1.swim(5);
+
+        System.out.println("\nСоздано животных: " + Animal.animalCount);
+        System.out.println("Создано собак: " + Dog.getDogCount());
+        System.out.println("Создано котов: " + Cat.getCatCount());
+
+        System.out.println("\n--- Кормление котов ---");
+
+        Cat[] cats = {cat1, cat2};
+        Bowl bowl = new Bowl(20);
+
+        for (Cat cat : cats) {
+            cat.eat(bowl);
+            bowl.info();
         }
+
+        System.out.println("\nСытость котов:");
+        for (Cat cat : cats) {
+            System.out.println(cat.name + " сытость: " + cat.isFull());
+        }
+
+        System.out.println("\nДобавляем еду...");
+        bowl.addFood(30);
+        bowl.info();
     }
 }
