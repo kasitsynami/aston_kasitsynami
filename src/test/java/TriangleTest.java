@@ -1,7 +1,7 @@
 import org.example.Triangle;
 import static org.junit.jupiter.api.Assertions.*;
 
-class TriangleTest {
+public class TriangleTest {
 
     @Test
     void testArea() {

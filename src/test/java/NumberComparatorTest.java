@@ -1,7 +1,7 @@
 import org.example.NumberComparator;
 import static org.junit.jupiter.api.Assertions.*;
 
-class NumberComparatorTest {
+public class NumberComparatorTest {
 
     @Test
     void testEqual() {

@@ -1,7 +1,7 @@
 import org.example.Factorial;
 import static org.junit.jupiter.api.Assertions.*;
 
-class FactorialTest {
+public class FactorialTest {
 
     @Test
     void testFactorial() {
