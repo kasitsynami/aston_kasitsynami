@@ -9,4 +9,3 @@ public class BaseTest {
     static void setup() {
         RestAssured.baseURI = "https://postman-echo.com";
     }
-}

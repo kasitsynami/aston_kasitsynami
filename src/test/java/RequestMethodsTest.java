@@ -74,4 +74,3 @@ public class RequestMethodsTest extends BaseTest {
                 .statusCode(200)
                 .body("url", containsString("/delete"));
     }
-}
