@@ -17,4 +17,3 @@ class NumberComparatorTest {
     void testGreater() {
         assertTrue(NumberComparator.compare(7, 5) > 0);
     }
-}

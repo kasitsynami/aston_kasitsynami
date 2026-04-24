@@ -28,4 +28,3 @@ public class CalculatorTest {
         assertThrows(ArithmeticException.class,
                 () -> Calculator.divide(5, 0));
     }
-}

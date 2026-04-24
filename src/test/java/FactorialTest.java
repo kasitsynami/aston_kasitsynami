@@ -18,4 +18,3 @@ class FactorialTest {
         assertThrows(IllegalArgumentException.class,
                 () -> Factorial.calculate(-1));
     }
-}

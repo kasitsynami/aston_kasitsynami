@@ -13,4 +13,3 @@ class TriangleTest {
         assertThrows(IllegalArgumentException.class,
                 () -> Triangle.area(1, 2, 10));
     }
-}
