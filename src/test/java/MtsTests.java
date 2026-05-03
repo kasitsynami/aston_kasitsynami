@@ -52,4 +52,3 @@ public class MtsTests {
         assertTrue(paymentPage.areCardFieldsPresent());
         assertTrue(paymentPage.arePaymentLogosPresent());
     }
-}

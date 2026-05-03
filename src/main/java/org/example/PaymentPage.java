@@ -32,4 +32,3 @@ public class PaymentPage {
     public boolean arePaymentLogosPresent() {
         return driver.findElements(logos).size() > 0;
     }
-}

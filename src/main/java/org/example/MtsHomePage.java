@@ -62,4 +62,3 @@ public class MtsHomePage {
     public boolean areLogosDisplayed() {
         return driver.findElements(paymentLogos).size() > 0;
     }
-}
